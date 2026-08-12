@@ -5,7 +5,7 @@
 ![Downloads](https://img.shields.io/github/downloads/totalitarian/ha-zeromouse/total?label=Downloads&style=for-the-badge)
 [![Validate](https://img.shields.io/github/actions/workflow/status/totalitarian/ha-zeromouse/hassfest.yaml?branch=main&label=Hassfest&style=for-the-badge)](https://github.com/totalitarian/ha-zeromouse/actions/workflows/hassfest.yaml)
 [![HACS Validation](https://img.shields.io/github/actions/workflow/status/totalitarian/ha-zeromouse/hacs.yaml?branch=main&label=HACS&style=for-the-badge)](https://github.com/totalitarian/ha-zeromouse/actions/workflows/hacs.yaml)
-[![HACS](https://img.shields.io/badge/HACS-Custom-orange.svg?logo=HomeAssistantCommunityStore&logoColor=white&style=for-the-badge)](https://github.com/hacs/integration)
+[![HACS](https://img.shields.io/badge/HACS-Default-green.svg?logo=HomeAssistantCommunityStore&logoColor=white&style=for-the-badge)](https://github.com/hacs/integration)
 [![Community Forum](https://img.shields.io/static/v1.svg?label=Community&message=Forum&color=41bdf5&logo=HomeAssistant&logoColor=white&style=for-the-badge)](https://community.home-assistant.io/)
 
 ![Logo](https://raw.githubusercontent.com/totalitarian/ha-zeromouse/main/brand/zeromouse_icon.svg)
