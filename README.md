@@ -1,3 +1,4 @@
+![version](https://img.shields.io/badge/version-1.0.2-blue)
 # ZeroMouse - Home Assistant Integration
 
 [![Version](https://img.shields.io/github/manifest-json/v/totalitarian/ha-zeromouse?filename=custom_components%2Fzeromouse%2Fmanifest.json&color=slateblue&label=Version&style=for-the-badge)](https://github.com/totalitarian/ha-zeromouse/releases)
