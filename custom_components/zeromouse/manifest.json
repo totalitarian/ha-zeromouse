@@ -11,8 +11,7 @@
   "issue_tracker": "https://github.com/totalitarian/ha-zeromouse/issues",
   "requirements": [
     "boto3",
-    "pycognito",
-    "Pillow"
+    "pycognito"
   ],
   "version": "1.0.4"
 }
