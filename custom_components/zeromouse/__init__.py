@@ -34,6 +34,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
         "events": event_coordinator,
         "shadow": shadow_coordinator,
         "flap_meta": flap_meta_coordinator,
+        "options": dict(entry.options),
     }
 
     entry.async_on_unload(entry.add_update_listener(_async_update_listener))
@@ -43,7 +44,11 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
 
 
 async def _async_update_listener(hass: HomeAssistant, entry: ConfigEntry) -> None:
-    """Reload the entry when options (e.g. poll interval) change."""
+    """Reload the entry when options (e.g. poll interval) change. Data-only updates,
+    such as a refreshed Cognito refresh token, don't need a reload."""
+    stored = hass.data.get(DOMAIN, {}).get(entry.entry_id, {})
+    if stored.get("options") == dict(entry.options):
+        return
     await hass.config_entries.async_reload(entry.entry_id)
 
 

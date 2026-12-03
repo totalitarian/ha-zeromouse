@@ -98,7 +98,13 @@ class ZeroMouseAuth:
         if new_refresh_token and new_refresh_token != refresh_token:
             new_data = dict(self.entry.data)
             new_data[CONF_REFRESH_TOKEN] = new_refresh_token
-            self.hass.config_entries.async_update_entry(self.entry, data=new_data)
+            # This runs in an executor thread; config entries may only be updated
+            # from the event loop (HA raises on cross-thread async_update_entry).
+            self.hass.loop.call_soon_threadsafe(
+                lambda: self.hass.config_entries.async_update_entry(
+                    self.entry, data=new_data
+                )
+            )
 
         self._id_token = auth_result["IdToken"]
         self._id_token_expiration = datetime.now(timezone.utc) + timedelta(
